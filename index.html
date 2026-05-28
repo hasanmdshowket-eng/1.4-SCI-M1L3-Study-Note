@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 1, Lesson 3: Scientific Process and Inquiry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Strict enforcement of Times New Roman for the academic feel */
+        body {
+            font-family: "Times New Roman", Times, serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+        }
+        
+        .academic-shadow {
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #4f46e5, #9333ea);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Custom Table Styling */
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-bottom: 2rem;
+            background-color: white;
+            border-radius: 0.5rem;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        th {
+            background-color: #4b5563;
+            color: white;
+            text-align: left;
+            padding: 1rem;
+            font-size: 1.1rem;
+        }
+        td {
+            padding: 1rem;
+            border-bottom: 1px solid #e5e7eb;
+            font-size: 1.1rem;
+        }
+        tr:nth-child(even) { background-color: #f9fafb; }
+        
+        /* Interactive Elements */
+        .btn {
+            transition: all 0.2s ease-in-out;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        /* Sticky Timer Bar */
+        #timer-bar {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            backdrop-filter: blur(8px);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Sticky Header & Timer -->
+    <div id="timer-bar" class="bg-indigo-900/90 text-white py-3 px-6 shadow-md flex justify-between items-center">
+        <div class="font-bold text-xl flex items-center gap-2">
+            <span>🔬</span> Module 1: Lesson 3
+        </div>
+        <div id="timer-display" class="font-bold text-2xl tracking-widest text-yellow-300">
+            15:00
+        </div>
+        <div id="phase-display" class="text-sm font-semibold uppercase tracking-wider bg-indigo-700 px-3 py-1 rounded-full">
+            Reading Phase
+        </div>
+    </div>
+
+    <main class="max-w-4xl mx-auto p-4 sm:p-8">
+
+        <!-- SECTION 1: READING ACTIVITY -->
+        <section id="reading-section" class="space-y-8 fade-in">
+            
+            <div class="text-center py-8">
+                <h1 class="text-4xl sm:text-5xl font-extrabold mb-4 gradient-text">Scientific Process & Inquiry</h1>
+                <p class="text-xl text-gray-600">Grade 7 Science • Study Notes & Interactive Activity</p>
+            </div>
+
+            <div class="bg-white p-6 sm:p-10 rounded-xl academic-shadow border-t-8 border-indigo-600">
+                <h2 class="text-3xl font-bold mb-6 text-indigo-900 flex items-center gap-3">
+                    <span>📖</span> Essential Vocabulary
+                </h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Vocabulary Word</th>
+                            <th>Definition</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold text-indigo-700">Scientific Theory</td>
+                            <td>An explanation of observations or events based on knowledge gained from <em>many</em> observations and investigations.</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-indigo-700">Scientific Law</td>
+                            <td>A rule that describes a repeatable pattern in nature. It states what <em>will</em> happen.</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-indigo-700">Critical Thinking</td>
+                            <td>Comparing what you already know with new information to decide whether you agree with it.</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-indigo-700">Bias</td>
+                            <td>Intentional or unintentional prejudice toward a specific outcome.</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-indigo-700">Sampling</td>
+                            <td>A method of studying a small, random amount of something to learn about the larger whole.</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-indigo-700">Blind Study</td>
+                            <td>A test where the investigator, subject, or both do not know which item they are testing to reduce bias.</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-indigo-700">Repetition</td>
+                            <td>Repeating an experiment to see if you get the same results, proving the original test wasn't flawed.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Theory Card -->
+                <div class="bg-white p-8 rounded-xl academic-shadow border-t-4 border-blue-500">
+                    <h3 class="text-2xl font-bold mb-4 text-blue-800">1. Scientific Theory (The "Why" & "How")</h3>
+                    <ul class="list-disc pl-5 space-y-3 text-lg leading-relaxed">
+                        <li>Develops from <strong>many</strong> connected hypotheses, not just one guess.</li>
+                        <li>Based on observations and have evidence to back claims.</li>
+                        <li><strong>Examples:</strong> Big Bang Theory, Human Evolution, Continental Drift.</li>
+                        <li class="bg-blue-50 p-3 rounded-lg border border-blue-100 mt-4">
+                            <strong>Deep Dive: Kinetic Molecular Theory</strong><br>
+                            Explains <em>how</em> gas particles move (random motion, straight lines). Collisions are "elastic" (no kinetic energy is lost).
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Law Card -->
+                <div class="bg-white p-8 rounded-xl academic-shadow border-t-4 border-green-500">
+                    <h3 class="text-2xl font-bold mb-4 text-green-800">2. Scientific Law (The "What")</h3>
+                    <ul class="list-disc pl-5 space-y-3 text-lg leading-relaxed">
+                        <li>Describes a pattern in nature but <strong>does not</strong> explain why or how it happens. It just states that it <em>will</em> happen.</li>
+                        <li>Based on facts and proven evidence.</li>
+                        <li><strong>Examples:</strong> Ohm's Law (Voltage/Current), Laws of Motion.</li>
+                        <li class="bg-green-50 p-3 rounded-lg border border-green-100 mt-4">
+                            <strong>Deep Dive: Conservation of Energy</strong><br>
+                            Energy is neither created nor destroyed. The law states this fact, but doesn't explain <em>why</em>.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-xl academic-shadow">
+                <h2 class="text-3xl font-bold mb-4 text-purple-900">🧠 Evaluating Information & Critical Thinking</h2>
+                <p class="text-lg mb-4">When evaluating scientific information, you must use <strong>Critical Thinking</strong>. Great critical thinkers use these 5 skills:</p>
+                <div class="flex flex-wrap justify-center gap-4 mb-8">
+                    <span class="px-4 py-2 bg-purple-100 text-purple-800 rounded-full font-bold">1. Analysis</span>
+                    <span class="px-4 py-2 bg-purple-100 text-purple-800 rounded-full font-bold">2. Communication</span>
+                    <span class="px-4 py-2 bg-purple-100 text-purple-800 rounded-full font-bold">3. Creativity</span>
+                    <span class="px-4 py-2 bg-purple-100 text-purple-800 rounded-full font-bold">4. Problem-Solving</span>
+                    <span class="px-4 py-2 bg-purple-100 text-purple-800 rounded-full font-bold">5. Open-Mindedness</span>
+                </div>
+
+                <hr class="my-6">
+
+                <h3 class="text-2xl font-bold mb-4 text-red-700">⚠️ How to Prevent Bias</h3>
+                <p class="text-lg mb-4">Bias is prejudice. <em>Example: Assuming $2.00 toast tastes better than $0.50 toast just because of the price!</em></p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-red-50 p-4 rounded-lg"><strong>1. Sampling:</strong> Test a random representation, not the whole thing.</div>
+                    <div class="bg-red-50 p-4 rounded-lg"><strong>2. Blind Study:</strong> Hide the labels so personal biases can't interfere!</div>
+                    <div class="bg-red-50 p-4 rounded-lg"><strong>3. Recognize Bias:</strong> Be aware of your own prejudices.</div>
+                    <div class="bg-red-50 p-4 rounded-lg"><strong>4. Repetition:</strong> Do the experiment again to confirm results.</div>
+                </div>
+            </div>
+
+            <div class="bg-indigo-50 p-8 rounded-xl academic-shadow border-2 border-indigo-200">
+                <h2 class="text-3xl font-bold mb-6 text-center text-indigo-900">📊 Summary: Theory vs. Law</h2>
+                <table>
+                    <thead>
+                        <tr class="bg-indigo-800">
+                            <th class="text-white">Feature</th>
+                            <th class="text-white bg-blue-700">Scientific Theory</th>
+                            <th class="text-white bg-green-700">Scientific Law</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold">What does it do?</td>
+                            <td>Explains <strong>WHY</strong> or <strong>HOW</strong> an event occurs.</td>
+                            <td>States that an event <strong>WILL</strong> occur.</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">Complexity</td>
+                            <td>Very complex; contains many well-supported hypotheses.</td>
+                            <td>Simple; usually contains one hypothesis (often math).</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">Can it change?</td>
+                            <td><strong>YES.</strong> Modified/rejected if new info arises.</td>
+                            <td><strong>YES.</strong> Stands until an observation breaks the law.</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">Common Ground</td>
+                            <td colspan="2" class="text-center italic"><strong>BOTH</strong> are based on repeated observations and investigations.</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold text-red-600">The Golden Rule</td>
+                            <td class="font-bold">A theory will NEVER become a law.</td>
+                            <td class="font-bold">A law doesn't try to be a theory.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="text-center py-8">
+                <p class="text-xl mb-6 font-bold">Finished reading? Ready to test your knowledge?</p>
+                <div class="flex flex-col items-center gap-4 max-w-md mx-auto">
+                    <input type="text" id="student-name" placeholder="Enter your full name here" class="w-full p-3 border-2 border-indigo-300 rounded-lg text-lg focus:outline-none focus:border-indigo-600" required>
+                    <button onclick="startQuiz()" class="btn w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-4 px-8 rounded-full text-xl shadow-lg">
+                        Start 10-Minute Quiz 🚀
+                    </button>
+                    <p id="name-error" class="text-red-600 font-bold hidden">Please enter your name to start!</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SECTION 2: QUIZ ACTIVITY -->
+        <section id="quiz-section" class="hidden space-y-6">
+            <div class="text-center py-4">
+                <h2 class="text-3xl font-extrabold text-indigo-900">Module 1, Lesson 3: Quiz</h2>
+                <p class="text-lg text-gray-600">Answer all 15 questions. Good luck, <span id="display-student-name" class="font-bold text-indigo-600"></span>!</p>
+            </div>
+
+            <form id="quiz-form" class="space-y-8">
+                <!-- Questions will be injected here by JavaScript -->
+            </form>
+
+            <div class="text-center pt-8 pb-16">
+                <button type="button" onclick="submitQuiz()" class="btn bg-green-600 hover:bg-green-700 text-white font-bold py-4 px-10 rounded-full text-2xl shadow-xl w-full sm:w-auto">
+                    Submit Answers ✅
+                </button>
+            </div>
+        </section>
+
+        <!-- SECTION 3: RESULTS -->
+        <section id="result-section" class="hidden text-center py-12 space-y-8">
+            <div class="bg-white p-10 rounded-2xl academic-shadow border-4 border-indigo-600">
+                <h2 class="text-4xl font-extrabold mb-2 text-indigo-900">Quiz Completed!</h2>
+                <h3 class="text-2xl text-gray-700 mb-6">Student: <span id="result-name" class="font-bold"></span></h3>
+                
+                <div class="inline-block bg-gray-100 p-8 rounded-full mb-6 border-8 border-indigo-100">
+                    <p class="text-6xl font-extrabold text-indigo-700" id="score-display">0/15</p>
+                </div>
+                
+                <p id="score-message" class="text-2xl font-bold mb-8"></p>
+
+                <button onclick="downloadReport()" class="btn bg-blue-600 hover:bg-blue-800 text-white font-bold py-4 px-8 rounded-lg text-xl shadow-lg flex items-center justify-center gap-3 mx-auto">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                    </svg>
+                    Download Grading Report (.doc)
+                </button>
+            </div>
+            
+            <div id="review-section" class="text-left bg-white p-8 rounded-xl academic-shadow mt-8">
+                <h3 class="text-2xl font-bold mb-6 border-b pb-2">Answer Review</h3>
+                <div id="review-content" class="space-y-4"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        // --- QUIZ DATA ---
+        const questions = [
+            { q: "What does a scientific theory explain?", options: ["What will happen in nature", "Why or how an event occurs", "Personal opinions and feelings", "Mathematical formulas only"], answer: 1 },
+            { q: "What does a scientific law describe?", options: ["A repeatable pattern in nature (What will happen)", "Why a pattern occurs", "The history of the universe", "The creativity of scientists"], answer: 0 },
+            { q: "Can a scientific theory eventually become a scientific law?", options: ["Yes, if proven with math", "Yes, after 100 years", "No, a theory will NEVER become a law", "Only if scientists vote on it"], answer: 2 },
+            { q: "Which of the following is an example of a Scientific Theory?", options: ["Ohm's Law", "Law of Conservation of Energy", "Kinetic Molecular Theory", "Laws of Motion"], answer: 2 },
+            { q: "Which of the following is an example of a Scientific Law?", options: ["The Big Bang Theory", "Human Evolution", "Law of Conservation of Energy", "Continental Drift"], answer: 2 },
+            { q: "What is the definition of Critical Thinking?", options: ["Guessing the answer", "Comparing what you know with new info to decide if you agree", "Memorizing textbook facts", "Writing a scientific law"], answer: 1 },
+            { q: "Which of these is NOT one of the 5 critical thinking skills mentioned?", options: ["Analysis", "Communication", "Guessing", "Open-Mindedness"], answer: 2 },
+            { q: "What is intentional or unintentional prejudice toward a specific outcome called?", options: ["Bias", "Ethics", "Sampling", "Theory"], answer: 0 },
+            { q: "What is it called when you study a small, random amount of something to learn about the whole?", options: ["Repetition", "Blind Study", "Sampling", "Analysis"], answer: 2 },
+            { q: "What is a 'Blind Study' designed to do?", options: ["Test people's eyesight", "Hide labels/items so personal biases don't affect results", "Make the experiment go faster", "Prove a scientific law"], answer: 1 },
+            { q: "Why is repetition important in a scientific experiment?", options: ["It reduces bias and proves the first test wasn't flawed", "It makes the theory become a law", "It saves time and money", "It is legally required"], answer: 0 },
+            { q: "Assuming $2.00 toast tastes better than $0.50 toast just because of the price tag is an example of:", options: ["Critical Thinking", "A Scientific Law", "Bias", "Ethics"], answer: 2 },
+            { q: "Can science answer questions about personal values, beliefs, or religions?", options: ["Yes, completely", "No, these cannot be answered scientifically", "Only if using a blind study", "Yes, using the Big Bang Theory"], answer: 1 },
+            { q: "What do BOTH scientific theories and laws have in common?", options: ["They are both math equations", "They both explain 'why'", "They are both based on repeated observations", "Neither can ever be changed"], answer: 2 },
+            { q: "Which theory explains that gas particles move in constant, random motions and have 'elastic collisions'?", options: ["Big Bang Theory", "Conservation of Energy", "Kinetic Molecular Theory", "Continental Drift"], answer: 2 }
+        ];
+
+        // --- APP STATE ---
+        let timerInterval;
+        let readingTimeLeft = 15 * 60; // 15 minutes
+        let quizTimeLeft = 10 * 60;    // 10 minutes
+        let currentPhase = 'reading';  // 'reading' or 'quiz'
+        let studentName = '';
+        let studentScore = 0;
+        let userAnswers = [];
+
+        // --- DOM ELEMENTS ---
+        const timerDisplay = document.getElementById('timer-display');
+        const phaseDisplay = document.getElementById('phase-display');
+        const readingSection = document.getElementById('reading-section');
+        const quizSection = document.getElementById('quiz-section');
+        const resultSection = document.getElementById('result-section');
+        const nameInput = document.getElementById('student-name');
+        const nameError = document.getElementById('name-error');
+        const quizForm = document.getElementById('quiz-form');
+
+        // --- INITIALIZATION ---
+        window.onload = () => {
+            renderQuiz();
+            startTimer(readingTimeLeft, 'reading');
+        };
+
+        // --- TIMER LOGIC ---
+        function startTimer(duration, phase) {
+            clearInterval(timerInterval);
+            let timer = duration;
+            updateTimerUI(timer);
+            
+            timerInterval = setInterval(() => {
+                timer--;
+                updateTimerUI(timer);
+                
+                if (timer <= 0) {
+                    clearInterval(timerInterval);
+                    if (phase === 'reading') {
+                        alert("Reading time is up! Please enter your name and start the quiz.");
+                    } else if (phase === 'quiz') {
+                        alert("Quiz time is up! Auto-submitting your answers.");
+                        submitQuiz();
+                    }
+                }
+            }, 1000);
+        }
+
+        function updateTimerUI(seconds) {
+            const m = Math.floor(seconds / 60).toString().padStart(2, '0');
+            const s = (seconds % 60).toString().padStart(2, '0');
+            timerDisplay.textContent = `${m}:${s}`;
+            
+            if (seconds <= 60) {
+                timerDisplay.classList.remove('text-yellow-300');
+                timerDisplay.classList.add('text-red-400', 'animate-pulse');
+            }
+        }
+
+        // --- QUIZ LOGIC ---
+        function renderQuiz() {
+            questions.forEach((q, index) => {
+                const qHTML = `
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                        <p class="font-bold text-xl mb-4"><span class="text-indigo-600 mr-2">${index + 1}.</span> ${q.q}</p>
+                        <div class="space-y-3">
+                            ${q.options.map((opt, optIndex) => `
+                                <label class="flex items-center p-3 rounded bg-gray-50 hover:bg-indigo-50 cursor-pointer transition border border-transparent hover:border-indigo-200">
+                                    <input type="radio" name="q${index}" value="${optIndex}" class="w-5 h-5 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                                    <span class="ml-3 text-lg">${opt}</span>
+                                </label>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+                quizForm.innerHTML += qHTML;
+            });
+        }
+
+        function startQuiz() {
+            studentName = nameInput.value.trim();
+            if (!studentName) {
+                nameError.classList.remove('hidden');
+                nameInput.focus();
+                return;
+            }
+            nameError.classList.add('hidden');
+            document.getElementById('display-student-name').textContent = studentName;
+            
+            // UI Transition
+            readingSection.classList.add('hidden');
+            quizSection.classList.remove('hidden');
+            phaseDisplay.textContent = 'Quiz Phase';
+            phaseDisplay.classList.replace('bg-indigo-700', 'bg-red-600');
+            timerDisplay.classList.remove('text-red-400', 'animate-pulse');
+            timerDisplay.classList.add('text-yellow-300');
+            
+            window.scrollTo(0, 0);
+            currentPhase = 'quiz';
+            startTimer(quizTimeLeft, 'quiz');
+        }
+
+        function submitQuiz() {
+            clearInterval(timerInterval);
+            timerDisplay.textContent = "00:00";
+            phaseDisplay.textContent = 'Completed';
+            phaseDisplay.classList.replace('bg-red-600', 'bg-green-600');
+
+            studentScore = 0;
+            userAnswers = [];
+            const formData = new FormData(quizForm);
+
+            questions.forEach((q, index) => {
+                const selected = formData.get(`q${index}`);
+                const isCorrect = selected == q.answer;
+                if (isCorrect) studentScore++;
+                
+                userAnswers.push({
+                    question: q.q,
+                    studentAnswer: selected ? q.options[selected] : "No Answer",
+                    correctAnswer: q.options[q.answer],
+                    isCorrect: isCorrect
+                });
+            });
+
+            showResults();
+        }
+
+        function showResults() {
+            quizSection.classList.add('hidden');
+            resultSection.classList.remove('hidden');
+            window.scrollTo(0, 0);
+
+            document.getElementById('result-name').textContent = studentName;
+            document.getElementById('score-display').textContent = `${studentScore}/15`;
+
+            const msgEl = document.getElementById('score-message');
+            if (studentScore === 15) { msgEl.textContent = "Perfect Score! Amazing job! 🏆"; msgEl.className += " text-green-600"; }
+            else if (studentScore >= 11) { msgEl.textContent = "Great work! You know your stuff! 🌟"; msgEl.className += " text-blue-600"; }
+            else if (studentScore >= 7) { msgEl.textContent = "Good effort! Review the notes to master the topics. 👍"; msgEl.className += " text-yellow-600"; }
+            else { msgEl.textContent = "Keep practicing! Review the reading section again. 📚"; msgEl.className += " text-red-600"; }
+
+            // Render Review
+            const reviewContent = document.getElementById('review-content');
+            let reviewHTML = "";
+            userAnswers.forEach((ans, i) => {
+                const color = ans.isCorrect ? 'text-green-700 bg-green-50' : 'text-red-700 bg-red-50';
+                const icon = ans.isCorrect ? '✔️' : '❌';
+                reviewHTML += `
+                    <div class="p-4 rounded-lg border ${ans.isCorrect ? 'border-green-200' : 'border-red-200'} ${color}">
+                        <p class="font-bold">${i + 1}. ${ans.question}</p>
+                        <p class="mt-1">Your answer: <strong>${ans.studentAnswer}</strong> ${icon}</p>
+                        ${!ans.isCorrect ? `<p class="mt-1 text-sm text-gray-800">Correct answer: <strong>${ans.correctAnswer}</strong></p>` : ''}
+                    </div>
+                `;
+            });
+            reviewContent.innerHTML = reviewHTML;
+        }
+
+        // --- WORD EXPORT LOGIC ---
+        function downloadReport() {
+            const dateStr = new Date().toLocaleDateString();
+            let tableRows = "";
+            
+            userAnswers.forEach((ans, i) => {
+                tableRows += `
+                    <tr>
+                        <td style="padding:8px; border: 1px solid #ccc; font-family:'Times New Roman', serif;">${i + 1}</td>
+                        <td style="padding:8px; border: 1px solid #ccc; font-family:'Times New Roman', serif;">${ans.question}</td>
+                        <td style="padding:8px; border: 1px solid #ccc; font-family:'Times New Roman', serif; color: ${ans.isCorrect ? 'green' : 'red'};">${ans.studentAnswer}</td>
+                        <td style="padding:8px; border: 1px solid #ccc; font-family:'Times New Roman', serif;">${ans.correctAnswer}</td>
+                    </tr>
+                `;
+            });
+
+            // Construct Word Document HTML structure
+            const htmlContent = `
+            <html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+            <head>
+                <meta charset='utf-8'>
+                <title>Grading Report</title>
+                <style>
+                    body { font-family: "Times New Roman", Times, serif; }
+                    h1 { color: #1e3a8a; text-align: center; }
+                    .header-info { margin-bottom: 20px; font-size: 14pt; }
+                    table { border-collapse: collapse; width: 100%; }
+                    th { background-color: #4f46e5; color: white; padding: 10px; text-align: left; }
+                </style>
+            </head>
+            <body>
+                <h1>Science Lesson Grading Report</h1>
+                <hr>
+                <div class="header-info">
+                    <p><strong>Module:</strong> 1, Lesson 3: Scientific Process and Inquiry</p>
+                    <p><strong>Student Name:</strong> ${studentName}</p>
+                    <p><strong>Date:</strong> ${dateStr}</p>
+                    <p><strong>Final Score:</strong> ${studentScore} / 15 (${Math.round((studentScore/15)*100)}%)</p>
+                </div>
+                <br>
+                <h2>Question Breakdown</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Question</th>
+                            <th>Student Answer</th>
+                            <th>Correct Answer</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        ${tableRows}
+                    </tbody>
+                </table>
+            </body>
+            </html>
+            `;
+
+            // Create Blob and Download Trigger
+            const blob = new Blob(['\ufeff', htmlContent], { type: 'application/msword' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = `Science_Report_${studentName.replace(/\s+/g, '_')}.doc`;
+            
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(url);
+        }
+    </script>
+</body>
+</html>
